@@ -11,7 +11,7 @@ class ListWrapper:
     def __init__(self, data: List[Any]):
         self.data = data
 
-    def to(self, device, non_blocking):
+    def to(self, device, non_blocking=False):
         return self.data
 
 
